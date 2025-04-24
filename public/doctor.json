@@ -1,0 +1,134 @@
+[
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Sarah Johnson",
+    "education": "MD, Harvard Medical School",
+    "speciality": "Cardiology",
+    "experience": "15 years",
+    "registration_number": "MD123456",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Michael Chen",
+    "education": "PhD, Johns Hopkins University",
+    "speciality": "Neurology",
+    "experience": "12 years",
+    "registration_number": "NR789012",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Emily Williams",
+    "education": "MBBS, Stanford University",
+    "speciality": "Pediatrics",
+    "experience": "8 years",
+    "registration_number": "PD345678",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Robert Brown",
+    "education": "MD, Mayo Clinic College of Medicine",
+    "speciality": "Orthopedics",
+    "experience": "20 years",
+    "registration_number": "OR901234",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Lisa Zhang",
+    "education": "MBBS, University of California",
+    "speciality": "Dermatology",
+    "experience": "10 years",
+    "registration_number": "DT567890",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. David Wilson",
+    "education": "MD, Yale School of Medicine",
+    "speciality": "Oncology",
+    "experience": "18 years",
+    "registration_number": "OC123789",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Jessica Lee",
+    "education": "PhD, University of Pennsylvania",
+    "speciality": "Psychiatry",
+    "experience": "9 years",
+    "registration_number": "PY456123",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Kevin Patel",
+    "education": "MBBS, Duke University",
+    "speciality": "Gastroenterology",
+    "experience": "14 years",
+    "registration_number": "GE789456",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Amanda Garcia",
+    "education": "MD, University of Chicago",
+    "speciality": "Endocrinology",
+    "experience": "11 years",
+    "registration_number": "EN012345",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Daniel Kim",
+    "education": "MBBS, Columbia University",
+    "speciality": "Rheumatology",
+    "experience": "7 years",
+    "registration_number": "RH678901",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. Olivia Martin",
+    "education": "MD, University of Michigan",
+    "speciality": "Pulmonology",
+    "experience": "13 years",
+    "registration_number": "PL234567",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0T1HMs7/doctor-sample.png",
+    "name": "Dr. James Anderson",
+    "education": "PhD, Northwestern University",
+    "speciality": "Urology",
+    "experience": "16 years",
+    "registration_number": "UR890123",
+    "Designation": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
+    "fee": "500",
+    "Availability": ["Sunday", "Monday", "Tuesday"]
+  }
+]
